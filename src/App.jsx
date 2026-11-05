@@ -107,6 +107,7 @@ function App() {
         'Standard Ebooks and Project Gutenberg discovery through Explore',
         'Zero content tracking, zero ads, zero reading streaks',
         'EPUB, PDF, and Markdown import support',
+        'Bulk import: select many files, or import a whole folder including subfolders',
         'Privacy-conscious reading model with no ads, no content tracking, and optional anonymous product analytics',
         'Lora + Lexend Deca curated typography',
       ],
@@ -656,7 +657,7 @@ function App() {
                 Explore brings public-domain discovery into the reader, so you can find classics without digging through archive pages first.
               </p>
               <p style={{ color: 'rgba(244,241,234,0.8)', maxWidth: 'none' }}>
-                Standard Ebooks and Project Gutenberg discovery sit beside your imported EPUB, PDF, and Markdown files.
+                Standard Ebooks and Project Gutenberg discovery sit beside your imported EPUB, PDF, and Markdown files. Already have a library? Import a whole folder at once, subfolders included.
               </p>
               <p style={{ color: 'var(--color-white)', marginTop: 'var(--space-6)', maxWidth: 'none' }}>
                 The result is still quiet: no ads, no streaks, no social feed, just a better way to swipe through long books on your phone.

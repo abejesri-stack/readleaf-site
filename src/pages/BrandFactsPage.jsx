@@ -97,6 +97,7 @@ const softwareSchema = {
     'Zero ads, zero content tracking, zero reading streaks',
     'Hand-vetted LEAF Editions of classic literature',
     'EPUB, PDF, and Markdown import support',
+    'Bulk import: select many files, or import a whole folder including subfolders',
     'Privacy-conscious reading model with no ads, no content tracking, and optional anonymous product analytics',
   ],
 }

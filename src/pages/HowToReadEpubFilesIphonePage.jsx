@@ -80,6 +80,10 @@ const faqItems = [
     a: 'Yes. Apple Books can be a simple built-in option for many EPUB and PDF files, especially if you prefer Apple-native library and iCloud workflows.',
   },
   {
+    q: 'How do I import a lot of EPUB files to iPhone at once?',
+    a: 'Put the books in a folder in the Files app, including iCloud Drive. In leaf, open the Library menu and choose Import folder to bring in the whole folder, subfolders included, or choose Import files to select several books. Other reading apps may handle this differently, so check before moving a large library.',
+  },
+  {
     q: 'What is the best EPUB reader for iPhone?',
     a: 'It depends on your workflow. leaf is a good fit for vertical-swipe EPUB reading, imports, free classics discovery, journals, notes, highlights, themes, fonts, optional Pro sync, and iCloud Book Vault. Apple Books is a simple built-in option, and Kindle is best when you already use Amazon or Kindle devices.',
   },
