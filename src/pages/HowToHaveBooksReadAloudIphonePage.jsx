@@ -1,6 +1,8 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import SiteHeader from '../components/SiteHeader.jsx'
+import SiteFooter from '../components/SiteFooter.jsx'
 
 const guideUrl = 'https://readleaf.co/guides/how-to-have-books-read-aloud-on-iphone'
 
@@ -49,10 +51,10 @@ const options = [
   },
   {
     name: 'leaf',
-    cost: 'Free, unlimited',
-    voices: "Apple's voices, on your iPhone",
-    bestFor: 'EPUB books and free classics, read aloud while each line lights up as you follow.',
-    limit: 'Ebooks only, not PDFs yet, and it uses the voices on your iPhone rather than cloud AI voices.',
+    cost: 'Free with Apple voices; leaf voices 20 min a day free, unlimited with leaf Pro',
+    voices: "Nineteen leaf voices or Apple's voices, on your iPhone",
+    bestFor: 'Ebooks, PDFs and free classics, read aloud while each line lights up as you follow.',
+    limit: 'leaf voices read English books on iPhones with 6 GB of memory or more; no cloud voices.',
   },
 ]
 
@@ -79,7 +81,7 @@ const faqItems = [
   },
   {
     q: 'Can leaf read PDFs aloud?',
-    a: 'Not yet. Narration in leaf works with EPUB and Markdown books and the free classics in its Explore tab. PDFs keep their original page layout in leaf, so they are read visually for now. For a PDF, Speak Screen is the simplest free option.',
+    a: 'Yes. leaf reads PDFs aloud as well as EPUB and Markdown books and the free classics in its Explore tab, following the column you are reading.',
   },
 ]
 
@@ -90,7 +92,7 @@ const articleSchema = {
   description:
     'Every way to have an ebook read aloud on iPhone in 2026, from the built-in Speak Screen to Kindle, ElevenReader, Speechify, Voice Dream, and leaf, with what each costs and where it falls short.',
   datePublished: '2026-10-04',
-  dateModified: '2026-10-04',
+  dateModified: '2026-11-28',
   author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-readalong.png',
@@ -174,23 +176,11 @@ export default function HowToHaveBooksReadAloudIphonePage() {
 
   return (
     <div style={{ minHeight: '100vh', background: 'var(--color-oatmeal)', color: 'var(--color-ink)' }}>
-      <nav style={{ padding: 'var(--space-4) var(--space-6)', borderBottom: '1px solid rgba(43,43,43,0.08)' }}>
-        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <Link to="/" style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-ink)', textDecoration: 'none' }}>
-            leaf
-          </Link>
-          <Link
-            to="/guides"
-            style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--color-ink-light)', textDecoration: 'none' }}
-          >
-            Guides
-          </Link>
-        </div>
-      </nav>
+      <SiteHeader />
 
       <header style={{ padding: 'var(--space-16) var(--space-4) var(--space-8)', maxWidth: '840px', margin: '0 auto' }}>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.15em', color: 'var(--color-accent)', marginBottom: 'var(--space-4)' }}>
-          Guide - Updated October 2026
+          Guide - Updated November 2026
         </p>
         <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.25rem, 5vw, 3.6rem)', lineHeight: 1.15, marginBottom: 'var(--space-6)' }}>
           How to Have Books Read Aloud on iPhone in 2026
@@ -199,7 +189,7 @@ export default function HowToHaveBooksReadAloudIphonePage() {
           Your iPhone can already read a book to you, and so can several apps. They differ in what they cost, how natural they sound, whether they work offline, and whether they are built for reading or just for listening. This guide covers each of them honestly, including where leaf fits and where it does not.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Written by the leaf team, October 4, 2026. Prices and features checked against each company&rsquo;s own pages, linked below.
+          Written by the leaf team, October 4, 2026; leaf&rsquo;s own details updated November 28, 2026. Prices and features checked against each company&rsquo;s own pages, linked below.
         </p>
       </header>
 
@@ -338,10 +328,10 @@ export default function HowToHaveBooksReadAloudIphonePage() {
               leaf is an ebook reader first. Turn on the voice in read-along and it reads the page aloud while the line you are on lights up, so you can read with your eyes, your ears, or both, and switch whenever you like.
             </p>
             <p style={{ ...textStyle, marginBottom: 'var(--space-3)' }}>
-              It uses the voices on your iPhone, so narration is free and unlimited, works offline, and your books are never uploaded. It keeps reading with the screen locked, with pause, play, and skip back on the lock screen and your headphones. It picks a voice in the book&rsquo;s language, and the Enhanced and Premium voices above make a real difference.
+              For English books it offers nineteen natural leaf voices that run on your iPhone and work offline. They are free for 20 minutes a day and unlimited with leaf Pro, on iPhones with 6 GB of memory or more. The voices built into iPhone are always free and unlimited, and the Enhanced and Premium voices above make a real difference. Either way your books are never uploaded, and it keeps reading with the screen locked, with pause, play, and skip back on the lock screen and your headphones.
             </p>
             <p style={textStyle}>
-              It reads EPUB and Markdown files and the 70,000+ free classics in its Explore tab. It does not read PDFs aloud yet, and its voices are Apple&rsquo;s rather than cloud AI voices.
+              It reads EPUB, Markdown and PDF files and the 70,000+ free classics in its Explore tab. Its voices run on the phone rather than in the cloud.
             </p>
           </div>
           <figure style={{ margin: 0, textAlign: 'center' }}>
@@ -421,6 +411,7 @@ export default function HowToHaveBooksReadAloudIphonePage() {
           <Link to="/guides" style={{ color: 'var(--color-ink)' }}>Back to all guides</Link>
         </p>
       </main>
+      <SiteFooter />
     </div>
   )
 }
