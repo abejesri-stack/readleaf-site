@@ -80,19 +80,19 @@
   .home-hero, .home-split { grid-template-columns: 1fr; }
   .home-hero { padding: var(--space-6) 1rem var(--space-12); gap: 0; }
 
-  /* On a phone the passage sits between the intro and the play button, so the
-     words lighting up are on screen while Lewis reads. */
+  /* On a phone the play button sits in the first screen, with the passage
+     straight below it, so the words lighting up are in view while Lewis reads. */
   .home-hero__copy { display: contents; }
   .home-hero h1 { order: 1; }
-  .home-hero__lede { order: 2; }
-  .home-hero__phone { order: 3; margin-bottom: var(--space-5); }
-  .hero-play { order: 4; justify-self: start; }
-  .home-hero__credit { order: 5; }
+  .home-hero__lede { order: 2; margin-bottom: var(--space-5); }
+  .hero-play { order: 3; justify-self: start; }
+  .home-hero__credit { order: 4; margin-bottom: var(--space-5); }
+  .home-hero__phone { order: 5; margin-bottom: var(--space-6); }
   .home-hero .app-store-badge { order: 6; justify-self: start; }
-  .home-hero__phone .phone-frame { max-width: 270px !important; }
-  .home-hero__phone .phone-frame__screen { aspect-ratio: 414 / 620; }
-  .hero-page { padding-top: 22%; }
-  .hero-page__text { font-size: 0.98rem; }
+  /* Real iPhone proportions, just narrower than on desktop. */
+  .home-hero__phone .phone-frame { max-width: 230px !important; }
+  .hero-page { padding-top: 26%; }
+  .hero-page__text { font-size: 0.88rem; }
 }
 
 /* Shared eyebrow label */
