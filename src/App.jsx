@@ -5,6 +5,7 @@ import { setPageMeta } from './seo.js'
 import SiteHeader from './components/SiteHeader.jsx'
 import HeroSection from './components/home/HeroSection.jsx'
 import VoicesSection from './components/home/VoicesSection.jsx'
+import PageSection from './components/home/PageSection.jsx'
 import './components/home/home.css'
 
 // ─── App Store Badge ─────────────────────────────────────────────────────────
@@ -135,6 +136,7 @@ function App() {
       <SiteHeader />
       <HeroSection />
       <VoicesSection />
+      <PageSection />
 
 
       {/* ═══════════════════════════════════════════════════════

@@ -142,3 +142,40 @@
 .voices-band__facts li::before { content: '· '; color: #b9a582; }
 .voices-band .voices-band__tier { color: #fff; font-size: 1.05rem; }
 .voices-band .voices-band__fine { font-size: 0.8rem; color: rgba(229, 229, 229, 0.55); }
+
+/* Page section */
+.flow-list { margin: var(--space-6) 0 0; padding: 0; list-style: none; }
+.flow-list li {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-top: 1px solid rgba(43, 43, 43, 0.08);
+}
+.flow-list__name { font-family: var(--font-serif); font-size: 1.15rem; color: var(--color-ink); }
+.flow-list__desc { font-size: 0.95rem; color: var(--color-ink-light); }
+
+/* A page slides up to the next every 4 s, with the app's settle curve.
+   Page 3 repeats page 1, so jumping back to the start is invisible. */
+.vertical-demo { height: 100%; overflow: hidden; }
+.vertical-demo__track { height: 300%; animation: vertical-demo 12s infinite; }
+.vertical-demo__page { height: calc(100% / 3); padding: 26% 9% 0; }
+.vertical-demo__page p {
+  margin: 0;
+  max-width: none;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.8;
+  color: var(--color-ink);
+}
+@keyframes vertical-demo {
+  0%, 30% { transform: translateY(0); animation-timing-function: cubic-bezier(0.30, 0.85, 0.55, 1.0); }
+  36%, 63% { transform: translateY(-33.3333%); animation-timing-function: cubic-bezier(0.30, 0.85, 0.55, 1.0); }
+  69%, 100% { transform: translateY(-66.6667%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vertical-demo__track { animation: none; }
+}
+@media (max-width: 480px) {
+  .flow-list li { grid-template-columns: 1fr; gap: 0; }
+}

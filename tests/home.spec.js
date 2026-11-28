@@ -49,3 +49,22 @@ test('starting a voice pauses the hero', async ({ page }) => {
   await expect(emma).toHaveAttribute('aria-pressed', 'true')
   await expect(hero).toHaveAttribute('aria-pressed', 'false')
 })
+
+test('page section says built for the phone without claiming vertical only', async ({ page }) => {
+  await page.goto('/')
+  const section = page.getByTestId('page-section')
+
+  await expect(section.getByRole('heading', { level: 2 })).toHaveText('Built for the phone.')
+  for (const flow of ['Page Curl', 'Slide', 'Continuous']) {
+    await expect(section.getByText(flow, { exact: true })).toBeVisible()
+  }
+  await expect(page.locator('body')).not.toContainText(/vertical only|vertical-only/i)
+})
+
+test('the sliding page holds still with reduced motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/')
+
+  const track = page.locator('.vertical-demo__track')
+  await expect(track).toHaveCSS('animation-name', 'none')
+})
