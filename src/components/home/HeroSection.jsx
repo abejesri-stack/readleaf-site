@@ -73,7 +73,9 @@ export default function HeroSection() {
             <p className="hero-page__text" data-testid="hero-passage">
               {words.map((word, index) => (
                 <span key={index}>
-                  <span className={index === active ? 'hero-word is-active' : 'hero-word'}>{word.word}</span>{' '}
+                  <span className={index === active ? 'hero-word is-active' : 'hero-word'}>{word.word}</span>
+                  {/* "nothing—absolutely": no space after a dash, as in the book */}
+                  {word.word.endsWith('—') ? '' : ' '}
                 </span>
               ))}
             </p>

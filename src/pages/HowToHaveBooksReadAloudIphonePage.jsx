@@ -180,7 +180,7 @@ export default function HowToHaveBooksReadAloudIphonePage() {
 
       <header style={{ padding: 'var(--space-16) var(--space-4) var(--space-8)', maxWidth: '840px', margin: '0 auto' }}>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.15em', color: 'var(--color-accent)', marginBottom: 'var(--space-4)' }}>
-          Guide - Updated October 2026
+          Guide - Updated November 2026
         </p>
         <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.25rem, 5vw, 3.6rem)', lineHeight: 1.15, marginBottom: 'var(--space-6)' }}>
           How to Have Books Read Aloud on iPhone in 2026
@@ -189,7 +189,7 @@ export default function HowToHaveBooksReadAloudIphonePage() {
           Your iPhone can already read a book to you, and so can several apps. They differ in what they cost, how natural they sound, whether they work offline, and whether they are built for reading or just for listening. This guide covers each of them honestly, including where leaf fits and where it does not.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Written by the leaf team, October 4, 2026. Prices and features checked against each company&rsquo;s own pages, linked below.
+          Written by the leaf team, October 4, 2026; leaf&rsquo;s own details updated November 28, 2026. Prices and features checked against each company&rsquo;s own pages, linked below.
         </p>
       </header>
 
