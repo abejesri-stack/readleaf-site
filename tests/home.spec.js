@@ -68,3 +68,24 @@ test('the sliding page holds still with reduced motion', async ({ page }) => {
   const track = page.locator('.vertical-demo__track')
   await expect(track).toHaveCSS('animation-name', 'none')
 })
+
+test('the homepage has six sections in order, then the footer', async ({ page }) => {
+  await page.goto('/')
+
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText([
+    'Nineteen voices, made for long listening.',
+    'Built for the phone.',
+    'Free classics built in. Your own books too.',
+    'Built by a single reader.',
+    'Start reading more, starting today.',
+  ])
+  await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Brand facts' })).toBeVisible()
+})
+
+test('the homepage fits a phone screen without sideways scrolling', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 })
+  await page.goto('/')
+
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+  expect(overflow).toBeLessThanOrEqual(0)
+})
