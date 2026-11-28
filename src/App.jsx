@@ -2,6 +2,9 @@ import { useEffect } from 'react'
 import { motion as Motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from './seo.js'
+import SiteHeader from './components/SiteHeader.jsx'
+import HeroSection from './components/home/HeroSection.jsx'
+import './components/home/home.css'
 
 // ─── App Store Badge ─────────────────────────────────────────────────────────
 const AppStoreBadge = () => (
@@ -128,129 +131,8 @@ function App() {
 
   return (
     <>
-      {/* ═══════════════════════════════════════════════════════
-          HERO - split layout matching brand slide reference
-          ═══════════════════════════════════════════════════════ */}
-      <section
-        style={{
-          minHeight: '100vh',
-          display: 'flex',
-          flexDirection: 'column',
-          background: 'var(--color-oatmeal)',
-          padding: '0 clamp(1.5rem, 5vw, 5rem)',
-          paddingBottom: 'clamp(3rem, 6vw, 5rem)',
-        }}
-      >
-        {/* ── Nav ── */}
-        <nav
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            padding: 'var(--space-4) 0',
-            borderBottom: '1px solid rgba(43,43,43,0.07)',
-            marginBottom: 'var(--space-8)',
-          }}
-        >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-            <img src="/leaf-app-icon.png" alt="leaf" width="28" height="28"
-              style={{ borderRadius: '7px', objectFit: 'cover' }} />
-            <span style={{ fontFamily: 'var(--font-serif)', fontSize: '1.2rem', color: 'var(--color-ink)' }}>
-              leaf
-            </span>
-          </div>
-          <a
-            href="https://apps.apple.com/app/leaf-ebook-reader/id6758810936"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              fontFamily: 'var(--font-sans)',
-              fontSize: '0.72rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.08em',
-              color: 'var(--color-ink-light)',
-              padding: '0.4rem 1rem',
-              border: '1px solid rgba(43,43,43,0.15)',
-              borderRadius: 'var(--radius-full)',
-              transition: 'all 0.2s ease',
-            }}
-            onMouseEnter={e => { e.currentTarget.style.background = 'var(--color-ink)'; e.currentTarget.style.color = 'var(--color-oatmeal)' }}
-            onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'var(--color-ink-light)' }}
-          >
-            Download Free
-          </a>
-        </nav>
-
-        {/* ── Split content ── */}
-        <div className="hero-grid" style={{ flex: 1, maxWidth: '1200px', margin: '0 auto', width: '100%' }}>
-          {/* Left: copy */}
-          <Motion.div
-            className="hero-copy"
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.9, ease: 'easeOut', delay: 0.1 }}
-            style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center' }}
-          >
-            <h1 style={{
-              fontFamily: 'var(--font-serif)',
-              fontSize: 'clamp(2.8rem, 5.5vw, 5.5rem)',
-              lineHeight: 1.05,
-              color: 'var(--color-ink)',
-              marginBottom: 'var(--space-5)',
-              letterSpacing: '-0.01em',
-            }}>
-              Swipe through<br /><em>books.</em>
-            </h1>
-
-            <p style={{
-              fontFamily: 'var(--font-sans)',
-              fontSize: 'clamp(0.9rem, 1.1vw, 1.05rem)',
-              color: 'var(--color-ink-light)',
-              lineHeight: 1.75,
-              maxWidth: '36ch',
-              marginBottom: 'var(--space-8)',
-              marginTop: 0,
-            }}>
-              Vertical-swipe reading. Built-in free classics.<br />
-              And a voice that reads along with you, free.
-            </p>
-
-            <AppStoreBadge />
-          </Motion.div>
-
-          {/* Right: phone screenshot */}
-          <Motion.div
-            className="hero-phone"
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.9, ease: 'easeOut', delay: 0.35 }}
-            style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'center' }}
-          >
-            <div style={{
-              background: '#1c1c1e',
-              borderRadius: '3rem',
-              padding: '10px',
-              maxWidth: '300px',
-              width: '100%',
-              filter: 'drop-shadow(0 30px 70px rgba(0,0,0,0.22))',
-            }}>
-              <div style={{ borderRadius: '2.5rem', overflow: 'hidden', position: 'relative' }}>
-                <div style={{
-                  position: 'absolute', top: '8px', left: '50%',
-                  transform: 'translateX(-50%)',
-                  width: '72px', height: '22px',
-                  background: '#1c1c1e', borderRadius: '12px', zIndex: 10,
-                }} aria-hidden="true" />
-                <img
-                  src="/screenshots/screenshot-cover-new.png"
-                  alt="leaf app displaying the Wuthering Heights book cover by Emily Brontë"
-                  style={{ width: '100%', height: 'auto', display: 'block' }}
-                />
-              </div>
-            </div>
-          </Motion.div>
-        </div>
-      </section>
+      <SiteHeader />
+      <HeroSection />
 
 
       {/* ═══════════════════════════════════════════════════════
