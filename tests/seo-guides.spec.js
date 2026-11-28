@@ -30,7 +30,7 @@ test('minimalist guide uses focused ebook reader targeting', async ({ page }) =>
 
   await expect(page).toHaveTitle('Best Minimalist eBook Reader Apps for iPhone in 2026 | leaf')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Best Minimalist eBook Reader Apps for iPhone in 2026')
-  await expect(page.locator('a[href="/guides/best-vertical-scrolling-ebook-apps-iphone"]')).toBeVisible()
+  await expect(page.locator('main a[href="/guides/best-vertical-scrolling-ebook-apps-iphone"]')).toBeVisible()
 })
 
 test('broader ebook reader guide targets iPhone and iOS queries', async ({ page }) => {

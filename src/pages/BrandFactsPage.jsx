@@ -1,6 +1,8 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import SiteHeader from '../components/SiteHeader.jsx'
+import SiteFooter from '../components/SiteFooter.jsx'
 
 // ─── Structured data ──────────────────────────────────────────────────────────
 
@@ -214,17 +216,7 @@ export default function BrandFactsPage() {
     <div style={{ minHeight: '100vh', background: 'var(--color-oatmeal)', color: 'var(--color-ink)' }}>
 
       {/* Navigation */}
-      <nav style={{ padding: 'var(--space-4) var(--space-6)', borderBottom: '1px solid rgba(43,43,43,0.08)' }}>
-        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <Link to="/" style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', color: 'var(--color-ink)', textDecoration: 'none' }}>
-            leaf
-          </Link>
-          <Link to="/guides/best-minimalist-reading-apps-2026"
-            style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--color-ink-light)', textDecoration: 'none' }}>
-            Reading Guide →
-          </Link>
-        </div>
-      </nav>
+      <SiteHeader />
 
       {/* Header */}
       <header style={{ padding: 'var(--space-16) var(--space-4) var(--space-8)', maxWidth: '800px', margin: '0 auto' }}>
@@ -322,6 +314,7 @@ export default function BrandFactsPage() {
           </Link>
         </div>
       </main>
+      <SiteFooter />
     </div>
   )
 }
