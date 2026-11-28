@@ -27,3 +27,25 @@ test('playing the hero lights the word being read', async ({ page }) => {
   await play.click()
   await expect(play).toHaveAttribute('aria-pressed', 'false')
 })
+
+test('voices band offers six voices and states the free allowance', async ({ page }) => {
+  await page.goto('/')
+  const band = page.getByTestId('voices-section')
+
+  await expect(band.getByRole('heading', { level: 2 })).toHaveText('Nineteen voices, made for long listening.')
+  await expect(band.getByRole('button', { name: /^Play / })).toHaveCount(6)
+  await expect(band.getByText('20 minutes free every day.')).toBeVisible()
+  await expect(band.getByText('leaf voices read English books')).toBeVisible()
+})
+
+test('starting a voice pauses the hero', async ({ page }) => {
+  await page.goto('/')
+  const hero = page.getByRole('button', { name: 'Hear Lewis read' })
+  const emma = page.getByRole('button', { name: 'Play Emma' })
+
+  await hero.click()
+  await expect(hero).toHaveAttribute('aria-pressed', 'true')
+  await emma.click()
+  await expect(emma).toHaveAttribute('aria-pressed', 'true')
+  await expect(hero).toHaveAttribute('aria-pressed', 'false')
+})

@@ -80,3 +80,65 @@
   .home-hero, .home-split { grid-template-columns: 1fr; }
   .home-hero { padding: var(--space-6) 1rem var(--space-12); }
 }
+
+/* Shared eyebrow label */
+.home-eyebrow {
+  margin-bottom: var(--space-3);
+  max-width: none;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+/* Voices band: leaf's Dark theme */
+.voices-band { background: var(--color-dark-paper); color: var(--color-dark-ink); }
+.voices-band h2 { color: #fff; }
+.voices-band .home-eyebrow { color: #b9a582; }
+.voices-band p { color: rgba(229, 229, 229, 0.75); }
+.voices-band__lede { max-width: 52ch; }
+.voices-band__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+  gap: var(--space-3);
+  margin: var(--space-8) 0 var(--space-3);
+}
+.voice-tile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid rgba(229, 229, 229, 0.14);
+  border-radius: var(--radius-lg);
+}
+.voice-tile__play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-dark-ink);
+  color: var(--color-dark-paper);
+  cursor: pointer;
+}
+.voice-tile__play[aria-pressed='true'] { background: #fff; }
+.voice-tile__play:focus-visible { outline: 2px solid #b9a582; outline-offset: 3px; }
+.voices-band .voice-tile__name { margin: 0; color: #fff; font-family: var(--font-serif); font-size: 1.15rem; }
+.voices-band .voice-tile__accent { margin: 0; font-size: 0.8rem; }
+.voices-band__more { font-size: 0.9rem; }
+.voices-band__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  margin: var(--space-6) 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-dark-ink);
+}
+.voices-band__facts li::before { content: '· '; color: #b9a582; }
+.voices-band .voices-band__tier { color: #fff; font-size: 1.05rem; }
+.voices-band .voices-band__fine { font-size: 0.8rem; color: rgba(229, 229, 229, 0.55); }
