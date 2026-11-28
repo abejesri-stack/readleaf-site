@@ -55,6 +55,8 @@ has also grown to 11 sections, one per feature.
 - Three facts: on your iPhone · works offline · your books are never uploaded.
 - Tier line: "20 minutes free every day. Unlimited with leaf Pro. Apple's voices are always
   free." (Matches `NarrationVoiceSheet`: free readers get 20 minutes a day of leaf voices.)
+- Fine print: "leaf voices read English books on iPhones with 6 GB of memory or more. Other
+  books use Apple's voices." (`LeafVoice.available`: English, at least 5,000,000,000 bytes.)
 
 ### 3. The page
 
@@ -65,8 +67,8 @@ other readers:
   already moves on a phone. Page Curl and Slide can also turn sideways, and Continuous
   scrolls (names match `ReadingFlow.displayTitle`). Never say leaf is vertical only. Show it
   rather than describe it: a phone frame where a page slides up to the next every few seconds
-  (CSS, from two screenshots; no video). With `prefers-reduced-motion` it shows one still
-  page.
+  (CSS, two pages of public-domain text as HTML, so it stays sharp and needs no new
+  screenshots; no video). With `prefers-reduced-motion` it shows one still page.
 - Then, as supporting points: pages that end on a complete thought, read-along (Line,
   Highlight, Word) and picking up where you left off.
 - One current screenshot besides the vertical demo.
@@ -77,9 +79,10 @@ and vertical swiping.
 
 ### 4. Your library
 
-One section in place of three: free classics built in (Standard Ebooks and Project
-Gutenberg), importing your own EPUB, PDF and Markdown, bulk import, and PDFs that fit the
-phone. One screenshot.
+One section in place of four: free classics built in (Standard Ebooks and Project
+Gutenberg), importing your own EPUB, PDF and Markdown, bulk import, PDFs that fit the
+phone, and sync (books across devices with iCloud for free; progress, highlights, notes,
+journals and shelves with leaf Pro, plus its extra themes and typefaces). One screenshot.
 
 ### 5. Built by a single reader
 
@@ -94,6 +97,9 @@ Abe's note, about half its current length.
 - Update read-aloud wording to include leaf voices in: the homepage meta description and
   JSON-LD feature list, the brand facts page, `llms.txt` (generated from `scripts/routes.js`)
   and the "How to Have Books Read Aloud on iPhone" guide.
+- PDFs can be read aloud (shipped 4 Nov 2026, `73b2526`). Remove every "not PDFs yet" claim:
+  the read-aloud guide (table, leaf section, FAQ), the brand facts page and
+  `brand-facts.json`.
 - Remove sections and screenshots that the new structure no longer uses.
 
 ## Testing
