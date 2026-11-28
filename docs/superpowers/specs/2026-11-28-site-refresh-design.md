@@ -23,8 +23,8 @@ has also grown to 11 sections, one per feature.
 ### 1. Hero
 
 - Headline: "Read it. *Or hear it.*"
-- One line below: "A calm reader for iPhone. Free classics built in, and natural voices that
-  read along with you."
+- One line below: "A calm reader for iPhone. Swipe up to turn the page, with free classics
+  built in and natural voices that read along with you."
 - A dark pill button: play icon, "Hear Lewis read", "0:09". Under it, in small text:
   "Kenneth Grahame, *The Wind in the Willows* · one of 19 leaf voices".
 - Then the App Store badge.
@@ -58,9 +58,20 @@ has also grown to 11 sections, one per feature.
 
 ### 3. The page
 
-One section in place of four: pages that end on a complete thought, the three ways to read
-(Page Curl, Slide, Continuous, matching `ReadingFlow.displayTitle`), read-along (Line,
-Highlight, Word) and picking up where you left off. One current screenshot.
+One section in place of four, led by vertical reading, leaf's main difference from other
+readers:
+
+- Headline: "Reading on iPhone should move vertically." Pages turn with a swipe up, the way
+  your thumb already moves on a phone, in all three ways to read: Page Curl, Slide and
+  Continuous (names match `ReadingFlow.displayTitle`). Show it rather than describe it: a phone
+  frame where a page slides up to the next every few seconds (CSS, from two screenshots; no
+  video). With `prefers-reduced-motion` it shows one still page.
+- Then, as supporting points: pages that end on a complete thought, read-along (Line,
+  Highlight, Word) and picking up where you left off.
+- One current screenshot besides the vertical demo.
+
+The page `<title>` keeps "Vertical-Swipe Book Reader for iPhone", and the meta description
+keeps vertical swiping first.
 
 ### 4. Your library
 
