@@ -7,6 +7,11 @@
   --color-ink-light: #5a5a5a;
   --color-accent: #8b7355;
   --color-white: #ffffff;
+  /* leaf's Dark theme (LeafTheme.dark in the app) */
+  --color-dark-paper: #1c1c1c;
+  --color-dark-ink: #e5e5e5;
+  /* leaf's Light theme paper */
+  --color-light-paper: #f5f5f3;
   
   /* Typography */
   --font-serif: 'Lora', serif;
@@ -208,3 +213,59 @@ a {
     gap: var(--space-5) !important;
   }
 }
+
+/* ── Shared components ─────────────────────────────────── */
+.app-store-badge { display: inline-block; transition: opacity 0.2s ease; }
+.app-store-badge:hover { opacity: 0.8; }
+.app-store-badge img { display: block; }
+
+.phone-frame {
+  width: 100%;
+  background: #1c1c1e;
+  border-radius: 3rem;
+  padding: 10px;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.2));
+}
+.phone-frame__screen {
+  position: relative;
+  aspect-ratio: 414 / 900;
+  border-radius: 2.5rem;
+  overflow: hidden;
+  background: var(--color-light-paper);
+}
+.phone-frame--dark .phone-frame__screen { background: var(--color-dark-paper); }
+.phone-frame__island {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 22px;
+  border-radius: 12px;
+  background: #1c1c1e;
+  z-index: 2;
+}
+.phone-frame__screen > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.feature-badge { display: flex; gap: 0.85rem; align-items: flex-start; }
+.feature-badge__tick {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  border-radius: 50%;
+  color: var(--color-accent);
+  background: rgba(139, 115, 85, 0.12);
+  border: 1px solid rgba(139, 115, 85, 0.25);
+}
+.feature-badge__label {
+  margin: 0 0 0.15rem;
+  max-width: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+.feature-badge__desc { margin: 0; max-width: none; font-size: 0.85rem; line-height: 1.55; }
