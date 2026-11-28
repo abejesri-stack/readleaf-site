@@ -51,10 +51,10 @@ const options = [
   },
   {
     name: 'leaf',
-    cost: 'Free, unlimited',
-    voices: "Apple's voices, on your iPhone",
-    bestFor: 'EPUB books and free classics, read aloud while each line lights up as you follow.',
-    limit: 'Ebooks only, not PDFs yet, and it uses the voices on your iPhone rather than cloud AI voices.',
+    cost: 'Free with Apple voices; leaf voices 20 min a day free, unlimited with leaf Pro',
+    voices: "Nineteen leaf voices or Apple's voices, on your iPhone",
+    bestFor: 'Ebooks, PDFs and free classics, read aloud while each line lights up as you follow.',
+    limit: 'leaf voices read English books on iPhones with 6 GB of memory or more; no cloud voices.',
   },
 ]
 
@@ -81,7 +81,7 @@ const faqItems = [
   },
   {
     q: 'Can leaf read PDFs aloud?',
-    a: 'Not yet. Narration in leaf works with EPUB and Markdown books and the free classics in its Explore tab. PDFs keep their original page layout in leaf, so they are read visually for now. For a PDF, Speak Screen is the simplest free option.',
+    a: 'Yes. leaf reads PDFs aloud as well as EPUB and Markdown books and the free classics in its Explore tab, following the column you are reading.',
   },
 ]
 
@@ -92,7 +92,7 @@ const articleSchema = {
   description:
     'Every way to have an ebook read aloud on iPhone in 2026, from the built-in Speak Screen to Kindle, ElevenReader, Speechify, Voice Dream, and leaf, with what each costs and where it falls short.',
   datePublished: '2026-10-04',
-  dateModified: '2026-10-04',
+  dateModified: '2026-11-28',
   author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-readalong.png',
@@ -328,10 +328,10 @@ export default function HowToHaveBooksReadAloudIphonePage() {
               leaf is an ebook reader first. Turn on the voice in read-along and it reads the page aloud while the line you are on lights up, so you can read with your eyes, your ears, or both, and switch whenever you like.
             </p>
             <p style={{ ...textStyle, marginBottom: 'var(--space-3)' }}>
-              It uses the voices on your iPhone, so narration is free and unlimited, works offline, and your books are never uploaded. It keeps reading with the screen locked, with pause, play, and skip back on the lock screen and your headphones. It picks a voice in the book&rsquo;s language, and the Enhanced and Premium voices above make a real difference.
+              For English books it offers nineteen natural leaf voices that run on your iPhone and work offline. They are free for 20 minutes a day and unlimited with leaf Pro, on iPhones with 6 GB of memory or more. The voices built into iPhone are always free and unlimited, and the Enhanced and Premium voices above make a real difference. Either way your books are never uploaded, and it keeps reading with the screen locked, with pause, play, and skip back on the lock screen and your headphones.
             </p>
             <p style={textStyle}>
-              It reads EPUB and Markdown files and the 70,000+ free classics in its Explore tab. It does not read PDFs aloud yet, and its voices are Apple&rsquo;s rather than cloud AI voices.
+              It reads EPUB, Markdown and PDF files and the 70,000+ free classics in its Explore tab. Its voices run on the phone rather than in the cloud.
             </p>
           </div>
           <figure style={{ margin: 0, textAlign: 'center' }}>

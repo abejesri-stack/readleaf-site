@@ -84,6 +84,7 @@ const softwareSchema = {
     'Read-along mode that paces you through the page and lights each line as you read, with adjustable speed, tap to pause, and step back a sentence',
     'Column-aware PDF reading that shows one column at a time so text stays large without sideways scrolling',
     'Free read-aloud narration with the voices built into iPhone: unlimited, offline, and private, with lock-screen and headphone controls',
+    'leaf voices: nineteen natural English voices that run on the iPhone, offline; 20 minutes free each day, unlimited with leaf Pro',
     'PDF pages follow the app theme automatically in light or dark',
     'Ten reading themes including Sepia, Ivory, Mist, Forest, Midnight, and Amber Night',
     'Custom reading themes: design up to six of your own with leaf Pro',
@@ -129,7 +130,7 @@ const faqSchema = {
       name: 'Does leaf read books aloud?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Yes. Turn on the voice in read-along and leaf reads the page aloud while the current line stays highlighted. It uses the voices built into iPhone, so narration is free and unlimited, works offline, and never uploads your books. It keeps reading with the screen locked, and you can pause, play, or skip back 15 seconds from the lock screen or headphones. leaf picks a voice in the book's language; Apple's Enhanced and Premium voices, a free download in iPhone Settings, sound the most natural. Narration works with ebooks rather than PDFs.",
+        text: "Yes. Turn on the voice in read-along and leaf reads the page aloud while the current line stays highlighted, in ebooks and PDFs. For English books it offers nineteen natural leaf voices that run on the iPhone and work offline: 20 minutes free each day, unlimited with leaf Pro, on iPhones with 6 GB of memory or more. The voices built into iPhone are always free and unlimited. Either way your books are never uploaded, and narration keeps going with the screen locked, with pause, play, and skip back 15 seconds from the lock screen or headphones.",
       },
     },
     {
@@ -153,7 +154,7 @@ const faqSchema = {
       name: 'Is leaf free?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'leaf is free to download on the iOS App Store, and read-along and read-aloud narration are free. leaf Pro is an optional auto-renewable subscription for cross-device sync, extra themes and typefaces, and custom themes. leaf has no advertisements.',
+        text: 'leaf is free to download on the iOS App Store, and read-along and read-aloud narration with the voices built into iPhone are free. leaf voices are free for 20 minutes each day. leaf Pro is an optional auto-renewable subscription for unlimited leaf voices, cross-device sync, extra themes and typefaces, and custom themes. leaf has no advertisements.',
       },
     },
   ],
@@ -200,7 +201,7 @@ export default function BrandFactsPage() {
     { label: 'Platform', value: 'iOS' },
     { label: 'Core Technology', value: 'LeafEngine - prose-rhythm analysis for intelligent, thought-complete page breaks' },
     { label: 'Reading Modes', value: 'Slide (vertical snap), Page Curl (tactile page turn), Continuous (free scrolling)' },
-    { label: 'Read Aloud', value: 'Free, unlimited, offline narration with the voices built into iPhone; lock-screen and headphone controls' },
+    { label: 'Read Aloud', value: 'Nineteen natural leaf voices (English, 20 minutes free a day, unlimited with leaf Pro) or the voices built into iPhone (free, unlimited); offline; ebooks and PDFs; lock-screen and headphone controls' },
     { label: 'Public-Domain Discovery', value: 'Built-in Explore access for Standard Ebooks and Project Gutenberg discovery/import' },
     { label: 'Library Sync', value: 'leaf Pro sync for metadata, progress, annotations, journals, shelves, and covers; iCloud Book Vault for large originals' },
     { label: 'Privacy Model', value: 'No ads or content tracking · Optional account-backed sync for leaf Pro · Optional anonymous product analytics' },
