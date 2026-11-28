@@ -69,7 +69,7 @@ const appWriteups = [
     body:
       'leaf is built around vertical-swipe reading rather than a large commercial bookstore. It suits readers who import their own EPUB, PDF, or Markdown files, want a phone-first reading flow, or spend time with public-domain classics. Its curated Explore tab brings together Standard Ebooks and Project Gutenberg discovery, so readers can browse and import classics without leaving the app.',
     details:
-      'It can also read books aloud: turn on the voice in read-along and leaf narrates the page while the current line lights up, free and offline, using the voices built into iPhone, and it keeps going with the screen locked. It also includes reading journals, highlights and notes, passage and completion share cards, multiple reading flows, and detailed typography controls. Free reader themes include Light, Dark, System, and E-Ink; leaf Pro adds six more themes and up to six custom themes, Pro fonts including Literata, Spectral, and Merriweather, custom TTF/OTF fonts, and account-backed sync.',
+      'It can also read books aloud: turn on the voice in read-along and leaf narrates the page while the current line lights up, offline, and it keeps going with the screen locked. For English books it has nineteen natural leaf voices, free for 20 minutes a day and unlimited with leaf Pro; the voices built into iPhone are free and unlimited. It also includes reading journals, highlights and notes, passage and completion share cards, multiple reading flows, and detailed typography controls. Free reader themes include Light, Dark, System, and E-Ink; leaf Pro adds six more themes and up to six custom themes, Pro fonts including Literata, Spectral, and Merriweather, custom TTF/OTF fonts, and account-backed sync.',
     tradeoff:
       'The tradeoff is that leaf is iOS-first and built around vertical reading and discovery rather than a giant paid storefront.',
   },
@@ -145,7 +145,7 @@ const faqItems = [
   },
   {
     q: 'Which ebook reader apps can read books aloud on iPhone?',
-    a: 'leaf reads EPUB books and free classics aloud for free, offline, with the current line highlighted, and keeps going with the screen locked. The Kindle app’s Assistive Reader reads supported Kindle books aloud. Apple Books has no read-aloud mode of its own, but the iPhone’s built-in Speak Screen works in it and turns the pages. All three use the voices built into iPhone; apps such as ElevenReader use cloud AI voices instead, with metered or paid listening.',
+    a: 'leaf reads EPUB books, PDFs and free classics aloud offline, with the current line highlighted, and keeps going with the screen locked. It offers nineteen natural leaf voices for English books, which run on the iPhone (20 minutes free a day, unlimited with leaf Pro), as well as the voices built into iPhone, which are free and unlimited. The Kindle app’s Assistive Reader reads supported Kindle books aloud, and Apple Books has no read-aloud mode of its own, but the iPhone’s built-in Speak Screen works in it and turns the pages; both use the voices built into iPhone. Apps such as ElevenReader use cloud AI voices instead, with metered or paid listening.',
   },
   {
     q: 'Should I use Kindle or Apple Books on iPhone?',
@@ -169,7 +169,7 @@ const articleSchema = {
   description:
     'A practical comparison of the best ebook reader apps for iPhone and iOS, including leaf, Kindle, Apple Books, Kobo, Libby, and Google Play Books.',
   datePublished: '2026-05-17',
-  dateModified: '2026-10-04',
+  dateModified: '2026-11-28',
   author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-library.png',
@@ -238,7 +238,7 @@ export default function BestEbookReaderAppsPage() {
 
       <header style={{ padding: 'var(--space-16) var(--space-4) var(--space-8)', maxWidth: '840px', margin: '0 auto' }}>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.15em', color: 'var(--color-accent)', marginBottom: 'var(--space-4)' }}>
-          Guide · Updated October 2026
+          Guide · Updated November 2026
         </p>
         <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.25rem, 5vw, 3.6rem)', lineHeight: 1.15, marginBottom: 'var(--space-6)' }}>
           Best eBook Reader Apps for iPhone and iOS in 2026
@@ -430,7 +430,7 @@ export default function BestEbookReaderAppsPage() {
             {[
               ['You import your own books', 'Start with leaf if you want a vertical-swipe iPhone reading environment, especially for EPUBs, PDFs, Markdown, and classics.'],
               ['You read public-domain classics', 'Use leaf if you want Standard Ebooks and Project Gutenberg discovery integrated into the same app you read in.'],
-              ['You want books read aloud', 'Use leaf for free, offline narration of EPUBs and classics with the line highlighted as it reads. For Kindle books, use the Kindle app’s Assistive Reader.'],
+              ['You want books read aloud', 'Use leaf for offline narration of EPUBs, PDFs and classics with the line highlighted as it reads, in natural leaf voices or the free voices built into iPhone. For Kindle books, use the Kindle app’s Assistive Reader.'],
               ['You keep notes while reading', 'Use leaf if reading journals, highlights, notes, Markdown export, and share cards matter more than bookstore recommendations.'],
               ['You buy from Amazon', 'Use Kindle. It is the obvious choice when your library, recommendations, and devices already live in Amazon’s ecosystem.'],
               ['You borrow from the library', 'Use Libby. It solves a different problem from store apps: free library access with a card from a participating library.'],

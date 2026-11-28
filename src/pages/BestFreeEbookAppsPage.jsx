@@ -79,7 +79,7 @@ const appWriteups = [
     body:
       'leaf is the strongest fit if your idea of free ebooks is public-domain classics, imported EPUB files, and a vertical-swipe iPhone reading space. It is not trying to be a giant bookstore; it is built around reading books you already own or can legally download for free.',
     details:
-      'Its curated Explore tab brings Standard Ebooks and Project Gutenberg discovery into the app, and it can read those books aloud for free, offline, with the voices built into iPhone, so free classics double as free listening. leaf also supports EPUB, PDF, and Markdown imports, plus reading journals, highlights, notes, share cards, themes, fonts, custom fonts with leaf Pro, optional Pro sync, and iCloud Book Vault.',
+      'Its curated Explore tab brings Standard Ebooks and Project Gutenberg discovery into the app, and it can read those books aloud offline, so free classics double as free listening: with the voices built into iPhone for free and without limits, or with nineteen natural leaf voices for English books (20 minutes free each day, unlimited with leaf Pro). leaf also supports EPUB, PDF, and Markdown imports, plus reading journals, highlights, notes, share cards, themes, fonts, custom fonts with leaf Pro, optional Pro sync, and iCloud Book Vault.',
     tradeoff:
       'The tradeoff is that leaf is best for free classics and personal libraries, not for browsing a large commercial catalogue of current paid books.',
   },
@@ -181,7 +181,7 @@ const faqItems = [
   },
   {
     q: 'Can I listen to free books on iPhone?',
-    a: 'Yes, in a few ways. Libby lends audiobooks for free with a participating library card. LibriVox offers free public-domain audiobooks read by volunteers. And leaf reads public-domain classics and your own EPUB files aloud for free, offline, using the voices built into iPhone, with the current line highlighted so you can read along.',
+    a: 'Yes, in a few ways. Libby lends audiobooks for free with a participating library card. LibriVox offers free public-domain audiobooks read by volunteers. And leaf reads public-domain classics and your own EPUB files aloud offline, with the current line highlighted so you can read along. The voices built into iPhone are free and unlimited; its natural leaf voices are free for 20 minutes a day.',
   },
   {
     q: 'Is Libby really free?',
@@ -203,7 +203,7 @@ const articleSchema = {
   description:
     'A practical guide to the best free ebook apps and legal free book sources for iPhone, including leaf, Libby, Project Gutenberg, Standard Ebooks, Apple Books, Kindle, Kobo, and Google Play Books.',
   datePublished: '2026-05-23',
-  dateModified: '2026-10-04',
+  dateModified: '2026-11-28',
   author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-explore-new.png',
@@ -274,7 +274,7 @@ export default function BestFreeEbookAppsPage() {
 
       <header style={{ padding: 'var(--space-16) var(--space-4) var(--space-8)', maxWidth: '840px', margin: '0 auto' }}>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.15em', color: 'var(--color-accent)', marginBottom: 'var(--space-4)' }}>
-          Guide - Updated October 2026
+          Guide - Updated November 2026
         </p>
         <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.25rem, 5vw, 3.6rem)', lineHeight: 1.15, marginBottom: 'var(--space-6)' }}>
           Best Free eBook Apps and Sources for iPhone in 2026
