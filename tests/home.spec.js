@@ -76,9 +76,9 @@ test('the homepage sections come in order, then the footer', async ({ page }) =>
     'Nineteen voices, made for long listening.',
     'Built for the phone.',
     'Free classics built in. Your own books too.',
-    'Guides for reading on iPhone',
     'Built by a single reader.',
     'Start reading more, starting today.',
+    'Guides for reading on iPhone',
   ])
   await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Brand facts' })).toBeVisible()
 })

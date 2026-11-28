@@ -13,7 +13,7 @@ const GUIDES = [
 
 export default function GuidesSection() {
   return (
-    <section className="home-section" data-testid="guides-section">
+    <section className="home-section home-guides" data-testid="guides-section">
       <div className="home-section__inner">
         <p className="home-eyebrow">Guides</p>
         <h2>Guides for reading on iPhone</h2>

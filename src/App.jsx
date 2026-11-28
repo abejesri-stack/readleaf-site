@@ -76,9 +76,9 @@ function App() {
         <VoicesSection />
         <PageSection />
         <LibrarySection />
-        <GuidesSection />
         <FounderSection />
         <ClosingSection />
+        <GuidesSection />
       </main>
       <SiteFooter />
     </>
