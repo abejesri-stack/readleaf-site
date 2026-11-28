@@ -69,7 +69,7 @@ test('the sliding page holds still with reduced motion', async ({ page }) => {
   await expect(track).toHaveCSS('animation-name', 'none')
 })
 
-test('the homepage has six sections in order, then the footer', async ({ page }) => {
+test('the homepage sections come in order, then the footer', async ({ page }) => {
   await page.goto('/')
 
   await expect(page.getByRole('heading', { level: 2 })).toHaveText([
@@ -78,6 +78,7 @@ test('the homepage has six sections in order, then the footer', async ({ page })
     'Free classics built in. Your own books too.',
     'Built by a single reader.',
     'Start reading more, starting today.',
+    'Guides for reading on iPhone',
   ])
   await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Brand facts' })).toBeVisible()
 })
@@ -88,4 +89,21 @@ test('the homepage fits a phone screen without sideways scrolling', async ({ pag
 
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
   expect(overflow).toBeLessThanOrEqual(0)
+})
+
+test('the homepage links into the guides', async ({ page }) => {
+  await page.goto('/')
+  const guides = page.getByTestId('guides-section')
+
+  for (const path of [
+    '/guides/how-to-have-books-read-aloud-on-iphone',
+    '/guides/how-to-read-standard-ebooks-on-iphone',
+    '/guides/how-to-read-project-gutenberg-books-on-iphone',
+    '/guides/how-to-read-epub-files-on-iphone',
+    '/guides/how-to-read-pdfs-on-iphone',
+    '/guides/best-vertical-scrolling-ebook-apps-iphone',
+    '/guides',
+  ]) {
+    await expect(guides.locator(`a[href="${path}"]`)).toBeVisible()
+  }
 })

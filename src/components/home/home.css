@@ -227,3 +227,26 @@
   .home-split--reverse .home-split__visual { order: 1; }
   .founder-note { padding-left: var(--space-5); }
 }
+
+/* Guides */
+.guide-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 0 var(--space-8);
+  margin: var(--space-6) 0 var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+.guide-list li { border-top: 1px solid rgba(43, 43, 43, 0.08); }
+.guide-list a { display: block; padding: var(--space-3) 0; }
+.guide-list__title { display: block; font-family: var(--font-serif); font-size: 1.1rem; color: var(--color-ink); }
+.guide-list a:hover .guide-list__title { color: var(--color-accent); }
+.guide-list__desc { display: block; font-size: 0.9rem; color: var(--color-ink-light); }
+.guide-list__all {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+.home-guides { border-top: 1px solid rgba(43, 43, 43, 0.08); }
+.home-section.home-guides h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }

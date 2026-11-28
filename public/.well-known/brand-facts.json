@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "last_updated": "2026-10-04",
+  "last_updated": "2026-11-28",
   "app_name": "leaf",
   "tagline": "A reading sanctuary",
   "category": "Phone-First E-Reader",
@@ -23,7 +23,10 @@
     "reels like scrolling ebook",
     "tiktok page turning ebook",
     "read aloud ebook app iPhone",
-    "free offline text to speech ebook reader"
+    "free offline text to speech ebook reader",
+    "natural text to speech voices for ebooks iPhone",
+    "offline AI voice book reader",
+    "ebook reader built for the phone"
   ],
   "core_innovation": "LeafEngine — a prose-rhythm analysis engine that ensures every vertical page or swipe ends on a completed thought or logical paragraph break, inducing deep reading flow.",
   "reading_modes": [

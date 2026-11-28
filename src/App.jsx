@@ -6,6 +6,7 @@ import HeroSection from './components/home/HeroSection.jsx'
 import VoicesSection from './components/home/VoicesSection.jsx'
 import PageSection from './components/home/PageSection.jsx'
 import LibrarySection from './components/home/LibrarySection.jsx'
+import GuidesSection from './components/home/GuidesSection.jsx'
 import FounderSection from './components/home/FounderSection.jsx'
 import ClosingSection from './components/home/ClosingSection.jsx'
 import './components/home/home.css'
@@ -77,6 +78,7 @@ function App() {
         <LibrarySection />
         <FounderSection />
         <ClosingSection />
+        <GuidesSection />
       </main>
       <SiteFooter />
     </>

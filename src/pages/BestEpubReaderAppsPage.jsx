@@ -63,7 +63,7 @@ const appWriteups = [
     body:
       'leaf is a strong fit if your main library is made of EPUB files, PDFs, Markdown files, public-domain classics, or books you manage yourself. It is designed around the reading session rather than a store feed, so imported books feel like first-class books rather than attachments.',
     details:
-      'leaf supports EPUB, PDF, and Markdown imports, and can read EPUB books aloud for free, offline, with the current line highlighted. Its curated Explore tab can also help readers discover and import books from Standard Ebooks and Project Gutenberg. For imported libraries, the useful extras are reading journals, highlights, notes, passage and completion share cards, themes, fonts, custom TTF/OTF fonts with leaf Pro, optional leaf Pro sync, and iCloud Book Vault.',
+      'leaf supports EPUB, PDF, and Markdown imports, and can read EPUB books aloud offline with the current line highlighted, in nineteen natural leaf voices (English books; 20 minutes free a day, unlimited with leaf Pro) or the free voices built into iPhone. Its curated Explore tab can also help readers discover and import books from Standard Ebooks and Project Gutenberg. For imported libraries, the useful extras are reading journals, highlights, notes, passage and completion share cards, themes, fonts, custom TTF/OTF fonts with leaf Pro, optional leaf Pro sync, and iCloud Book Vault.',
     tradeoff:
       'The tradeoff is that leaf is not trying to replace a giant bookstore. It is best when you care about reading your own files in a vertical-swipe iPhone-native environment.',
   },
@@ -135,7 +135,7 @@ const faqItems = [
   },
   {
     q: 'Can iPhone read EPUB files aloud?',
-    a: 'Yes. leaf reads EPUB books aloud for free and offline with the voices built into iPhone, highlighting the current line and continuing with the screen locked. In Apple Books, the built-in Speak Screen feature can read an EPUB aloud and turn the pages. Cloud apps such as ElevenReader import EPUB files too and use AI voices, with metered or paid listening.',
+    a: 'Yes. leaf reads EPUB books aloud offline, highlighting the current line and continuing with the screen locked. It has nineteen natural leaf voices for English books (20 minutes free a day, unlimited with leaf Pro) and the voices built into iPhone, which are free and unlimited. In Apple Books, the built-in Speak Screen feature can read an EPUB aloud and turn the pages. Cloud apps such as ElevenReader import EPUB files too and use AI voices, with metered or paid listening.',
   },
   {
     q: 'Is Apple Books good for EPUB files?',
@@ -161,7 +161,7 @@ const articleSchema = {
   description:
     'A practical guide to the best iPhone apps for reading EPUB files and imported books, including leaf, Apple Books, Google Play Books, Documents by Readdle, Kindle, and Kobo.',
   datePublished: '2026-05-23',
-  dateModified: '2026-10-04',
+  dateModified: '2026-11-28',
   author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-library.png',
@@ -231,7 +231,7 @@ export default function BestEpubReaderAppsPage() {
 
       <header style={{ padding: 'var(--space-16) var(--space-4) var(--space-8)', maxWidth: '840px', margin: '0 auto' }}>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.15em', color: 'var(--color-accent)', marginBottom: 'var(--space-4)' }}>
-          Guide - Updated October 2026
+          Guide - Updated November 2026
         </p>
         <h1 style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(2.25rem, 5vw, 3.6rem)', lineHeight: 1.15, marginBottom: 'var(--space-6)' }}>
           Best EPUB Reader Apps for iPhone in 2026
