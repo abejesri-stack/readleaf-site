@@ -117,3 +117,44 @@ test('guide hub links to Project Gutenberg how-to guide', async ({ page }) => {
 
   await expect(page.locator('a[href="/guides/how-to-read-project-gutenberg-books-on-iphone"]').first()).toBeVisible()
 })
+
+const readSchema = async (page, selector) =>
+  JSON.parse(await page.locator(selector).evaluate((element) => element.textContent))
+
+test('best free read-aloud apps guide renders, credits Abe and lists the apps', async ({ page }) => {
+  await page.goto('/guides/best-free-read-aloud-apps-iphone', { waitUntil: 'domcontentloaded' })
+
+  await expect(page).toHaveTitle('Best Free Read-Aloud Apps for iPhone in 2026 | leaf')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Best Free Read-Aloud Apps for iPhone in 2026')
+  await expect(page.getByText('Quick answer', { exact: true })).toBeVisible()
+  await expect(page.getByText('Abe, founder of leaf').first()).toBeVisible()
+
+  const article = await readSchema(page, '#free-read-aloud-apps-article-schema')
+  expect(article.author).toMatchObject({ '@type': 'Person', name: 'Abe' })
+  expect(article.dateModified).toBe('2026-11-29')
+
+  const list = await readSchema(page, '#free-read-aloud-apps-list-schema')
+  expect(list['@type']).toBe('ItemList')
+  expect(list.itemListElement.map((item) => item.name)).toEqual(expect.arrayContaining(['leaf', 'Sandbook', 'ElevenReader']))
+  for (const item of list.itemListElement) {
+    await expect(page.locator(`[id="${item.url.split('#')[1]}"]`)).toBeAttached()
+  }
+
+  await expect(page.locator('main a[href="/guides/how-to-have-books-read-aloud-on-iphone"]').first()).toBeVisible()
+})
+
+test('read-aloud apps guide is linked from the guides hub, homepage and footer', async ({ page }) => {
+  const href = '/guides/best-free-read-aloud-apps-iphone'
+  await page.goto('/guides', { waitUntil: 'domcontentloaded' })
+  await expect(page.locator(`main a[href="${href}"]`).first()).toBeVisible()
+  await expect(page.locator(`footer a[href="${href}"]`)).toBeVisible()
+  await page.goto('/', { waitUntil: 'domcontentloaded' })
+  await expect(page.getByTestId('guides-section').locator(`a[href="${href}"]`)).toBeVisible()
+})
+
+test('guides credit Abe as their author', async ({ page }) => {
+  await page.goto('/guides/best-vertical-scrolling-ebook-apps-iphone', { waitUntil: 'domcontentloaded' })
+  const article = await readSchema(page, '#vertical-scroll-article-schema')
+  expect(article.author).toMatchObject({ '@type': 'Person', name: 'Abe', jobTitle: 'Founder of leaf' })
+  await expect(page.getByText('Reviewed by Abe, founder of leaf').first()).toBeVisible()
+})

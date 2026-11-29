@@ -26,6 +26,7 @@ export const routes = [
   guide('how-to-read-project-gutenberg-books-on-iphone', 'ProjectGutenbergIphoneGuidePage.jsx'),
   guide('best-apps-for-reading-classics-iphone', 'BestClassicsAppsPage.jsx'),
   guide('best-vertical-scrolling-ebook-apps-iphone', 'VerticalScrollingEbookAppsPage.jsx'),
+  guide('best-free-read-aloud-apps-iphone', 'BestFreeReadAloudAppsPage.jsx'),
   guide('best-minimalist-reading-apps-2026', 'GuidePage.jsx'),
   { route: '/brand-facts', source: 'src/pages/BrandFactsPage.jsx', file: 'brand-facts.html' },
   // Static pages from public/, not React routes.

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -74,7 +75,7 @@ const articleSchema = {
   description: 'A practical comparison of vertical scrolling ebook apps for iPhone, including leaf, Apple Books, Kindle, Kobo Books, and BookShelves.',
   datePublished: '2026-07-15',
   dateModified: '2026-07-15',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/leaf_slide.png',
   url: guideUrl,
@@ -149,7 +150,7 @@ export default function VerticalScrollingEbookAppsPage() {
           Vertical reading can mean a free-moving continuous scroll or a controlled upward swipe that advances one screen at a time. This guide compares both approaches so you can choose an iPhone reader that matches how you actually hold and move through a book.
         </p>
         <p style={{ ...bodyStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Reviewed by the leaf team on July 15, 2026. Product details were checked against the official sources linked in this guide.
+          Reviewed by {guideByline} on July 15, 2026. Product details were checked against the official sources linked in this guide.
         </p>
       </header>
 
@@ -319,7 +320,7 @@ export default function VerticalScrollingEbookAppsPage() {
             If you manage your own books, read our guides to <Link to="/guides/best-epub-reader-apps-iphone" style={linkStyle}>EPUB reader apps</Link> and <Link to="/guides/how-to-read-epub-files-on-iphone" style={linkStyle}>opening EPUB files on iPhone</Link>.
           </p>
           <p style={{ ...bodyStyle, fontSize: '0.85rem', fontStyle: 'italic', marginTop: 'var(--space-6)' }}>
-            This guide was prepared by the leaf team using publicly available product information as of July 2026. Reading controls can change, and leaf is included as a product made by the publisher of this guide.
+            This guide was prepared by {guideByline} using publicly available product information as of July 2026. Reading controls can change, and leaf is included as a product made by the publisher of this guide.
           </p>
         </section>
       </main>

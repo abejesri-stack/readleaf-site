@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -69,7 +70,7 @@ const articleSchema = {
     'Why reading on a phone is hard to sustain, what actually helps, and how read-along pacing differs from speed reading and audiobooks.',
   datePublished: '2026-09-04',
   dateModified: '2026-09-04',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-readalong.png',
   url: guideUrl,
@@ -160,7 +161,7 @@ export default function HowToFocusReadingIphonePage() {
           If you keep opening a book on your phone and closing it four paragraphs later, the problem probably is not willpower. This guide separates the two things that actually get in the way, and covers what helps with each.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Written by the leaf team, September 4, 2026.
+          Written by {guideByline}, September 4, 2026.
         </p>
       </header>
 

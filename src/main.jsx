@@ -15,6 +15,7 @@ import HowToHaveBooksReadAloudIphonePage from './pages/HowToHaveBooksReadAloudIp
 import ProjectGutenbergIphoneGuidePage from './pages/ProjectGutenbergIphoneGuidePage.jsx'
 import StandardEbooksIphoneGuidePage from './pages/StandardEbooksIphoneGuidePage.jsx'
 import VerticalScrollingEbookAppsPage from './pages/VerticalScrollingEbookAppsPage.jsx'
+import BestFreeReadAloudAppsPage from './pages/BestFreeReadAloudAppsPage.jsx'
 import GuidePage from './pages/GuidePage.jsx'
 import BrandFactsPage from './pages/BrandFactsPage.jsx'
 import WorkPage from './pages/WorkPage.jsx'
@@ -61,6 +62,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/guides/how-to-have-books-read-aloud-on-iphone" element={<HowToHaveBooksReadAloudIphonePage />} />
         <Route path="/guides/how-to-read-standard-ebooks-on-iphone" element={<StandardEbooksIphoneGuidePage />} />
         <Route path="/guides/best-vertical-scrolling-ebook-apps-iphone" element={<VerticalScrollingEbookAppsPage />} />
+        <Route path="/guides/best-free-read-aloud-apps-iphone" element={<BestFreeReadAloudAppsPage />} />
         <Route path="/guides/how-to-read-project-gutenberg-books-on-iphone" element={<ProjectGutenbergIphoneGuidePage />} />
         <Route path="/guides/best-apps-for-reading-classics-iphone" element={<BestClassicsAppsPage />} />
         <Route path="/guides/best-minimalist-reading-apps-2026" element={<GuidePage />} />

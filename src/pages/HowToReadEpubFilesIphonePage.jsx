@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -99,7 +100,7 @@ const articleSchema = {
     'A practical guide to opening, importing, and reading EPUB files on iPhone with leaf, Apple Books, Kindle, Files, and other iPhone workflows.',
   datePublished: '2026-06-20',
   dateModified: '2026-07-15',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-library.png',
   url: guideUrl,
@@ -185,7 +186,7 @@ export default function HowToReadEpubFilesIphonePage() {
           A practical guide to opening EPUB files on iPhone, choosing the right app, and deciding when Apple Books, Kindle, Files, or a dedicated reader like leaf makes the most sense.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Reviewed by the leaf team on July 15, 2026. File-handling steps were checked against the official sources linked below.
+          Reviewed by {guideByline} on July 15, 2026. File-handling steps were checked against the official sources linked below.
         </p>
       </header>
 
