@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -62,7 +63,7 @@ const articleSchema = {
   keywords: 'vertical scrolling ebook app, TikTok style reading app, Reels like scrolling ebook app, minimalist e-reader',
   datePublished: '2026-02-01',
   dateModified: '2026-07-15',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-pageturn-new.png',
   url: 'https://readleaf.co/guides/best-minimalist-reading-apps-2026',
@@ -401,7 +402,7 @@ export default function GuidePage() {
             If your focus is imported files, see our guide to the <Link to="/guides/best-epub-reader-apps-iphone" style={{ color: 'var(--color-accent)' }}>best EPUB reader apps for iPhone</Link>.
           </p>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: '0.85rem', lineHeight: 1.7, color: 'var(--color-ink-light)', fontStyle: 'italic' }}>
-            This guide was prepared by the leaf team. While we have endeavoured to represent each platform accurately based on publicly available information as of July 2026, readers are encouraged to evaluate each app directly. leaf is a free download on the iOS App Store.
+            This guide was prepared by {guideByline}. While we have endeavoured to represent each platform accurately based on publicly available information as of July 2026, readers are encouraged to evaluate each app directly. leaf is a free download on the iOS App Store.
           </p>
         </section>
 

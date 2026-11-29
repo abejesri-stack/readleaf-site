@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -99,7 +100,7 @@ const articleSchema = {
     'A practical guide to reading PDFs on iPhone, including why fixed-layout pages are hard on a phone, how to handle two-column papers, and when to convert to EPUB.',
   datePublished: '2026-09-02',
   dateModified: '2026-09-02',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-pdf-column.png',
   url: guideUrl,
@@ -192,7 +193,7 @@ export default function HowToReadPdfsIphonePage() {
           Opening a PDF on iPhone is easy. Reading a long one comfortably is not. This guide covers why fixed-layout pages fight a phone screen, what to do about two-column papers, and when converting to EPUB is worth it.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Reviewed by the leaf team on September 2, 2026. File-handling steps were checked against the official sources linked below.
+          Reviewed by {guideByline} on September 2, 2026. File-handling steps were checked against the official sources linked below.
         </p>
       </header>
 

@@ -6,6 +6,14 @@ import SiteFooter from '../components/SiteFooter.jsx'
 
 const guides = [
   {
+    title: 'Best Free Read-Aloud Apps for iPhone in 2026',
+    description:
+      'The best free apps that read books aloud on iPhone, compared on what is really free, natural voices, offline listening, and following along with the words.',
+    href: '/guides/best-free-read-aloud-apps-iphone',
+    updated: 'November 2026',
+    topics: ['Read aloud', 'Text to speech', 'Free apps'],
+  },
+  {
     title: 'How to Have Books Read Aloud on iPhone in 2026',
     description:
       'Every way to have an ebook read aloud on iPhone, from the built-in Speak Screen to Kindle, ElevenReader, Speechify, Voice Dream, and leaf, with what each costs and where it falls short.',
@@ -107,7 +115,7 @@ const topicSections = [
   {
     title: 'Listening and Read Aloud',
     description: 'Guides for having books read aloud on iPhone, text-to-speech voices, and reading along at a steady pace.',
-    guideHrefs: ['/guides/how-to-have-books-read-aloud-on-iphone', '/guides/how-to-focus-while-reading-on-iphone'],
+    guideHrefs: ['/guides/best-free-read-aloud-apps-iphone', '/guides/how-to-have-books-read-aloud-on-iphone', '/guides/how-to-focus-while-reading-on-iphone'],
   },
   {
     title: 'Free Books and Public-Domain Reading',

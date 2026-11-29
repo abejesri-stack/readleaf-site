@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -93,7 +94,7 @@ const articleSchema = {
     'Every way to have an ebook read aloud on iPhone in 2026, from the built-in Speak Screen to Kindle, ElevenReader, Speechify, Voice Dream, and leaf, with what each costs and where it falls short.',
   datePublished: '2026-10-04',
   dateModified: '2026-11-28',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-readalong.png',
   url: guideUrl,
@@ -189,7 +190,7 @@ export default function HowToHaveBooksReadAloudIphonePage() {
           Your iPhone can already read a book to you, and so can several apps. They differ in what they cost, how natural they sound, whether they work offline, and whether they are built for reading or just for listening. This guide covers each of them honestly, including where leaf fits and where it does not.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Written by the leaf team, October 4, 2026; leaf&rsquo;s own details updated November 28, 2026. Prices and features checked against each company&rsquo;s own pages, linked below.
+          Written by {guideByline}, October 4, 2026; leaf&rsquo;s own details updated November 28, 2026. Prices and features checked against each company&rsquo;s own pages, linked below.
         </p>
       </header>
 
@@ -365,6 +366,9 @@ export default function HowToHaveBooksReadAloudIphonePage() {
             <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>Documents and study across phone and computer:</strong> Speechify.</li>
             <li><strong style={strong}>Deep accessibility controls:</strong> Voice Dream Reader.</li>
           </ul>
+          <p style={{ ...textStyle, marginTop: 'var(--space-4)' }}>
+            Comparing free plans? See the <Link to="/guides/best-free-read-aloud-apps-iphone" style={{ color: 'var(--color-ink)' }}>best free read-aloud apps for iPhone</Link>, including Sandbook, NaturalReader and CocoReader.
+          </p>
         </section>
 
         <section style={{ marginBottom: 'var(--space-10)' }}>

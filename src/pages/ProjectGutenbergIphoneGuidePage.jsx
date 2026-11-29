@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { setPageMeta } from '../seo.js'
+import { guideAuthor, guideByline } from '../author.js'
 import SiteHeader from '../components/SiteHeader.jsx'
 import SiteFooter from '../components/SiteFooter.jsx'
 
@@ -95,7 +96,7 @@ const articleSchema = {
     'A practical guide to reading Project Gutenberg books on iPhone, including EPUB downloads, Safari, Apple Books, Kindle workflows, and leaf Explore.',
   datePublished: '2026-05-24',
   dateModified: '2026-07-15',
-  author: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
+  author: guideAuthor,
   publisher: { '@type': 'Organization', name: 'leaf', alternateName: 'leaf: eBook Reader', url: 'https://readleaf.co/' },
   image: 'https://readleaf.co/screenshots/screenshot-explore-new.png',
   url: guideUrl,
@@ -180,7 +181,7 @@ export default function ProjectGutenbergIphoneGuidePage() {
           A practical guide to finding free public-domain books on Project Gutenberg, choosing the right format, and reading them comfortably on iPhone.
         </p>
         <p style={{ ...textStyle, fontSize: '0.82rem', marginTop: 'var(--space-4)' }}>
-          Reviewed by the leaf team on July 15, 2026. Download and format guidance was checked against Project Gutenberg's official help pages.
+          Reviewed by {guideByline} on July 15, 2026. Download and format guidance was checked against Project Gutenberg's official help pages.
         </p>
       </header>
 

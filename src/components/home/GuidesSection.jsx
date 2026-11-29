@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 // Plain links with descriptive text, so readers and search engines can reach
 // the guides from the homepage, not only from the header and footer.
 const GUIDES = [
+  { to: '/guides/best-free-read-aloud-apps-iphone', title: 'Best free read-aloud apps for iPhone', desc: 'What each one really gives you for free.' },
   { to: '/guides/how-to-have-books-read-aloud-on-iphone', title: 'How to have books read aloud on iPhone', desc: 'Every option, from Speak Screen to natural voices.' },
   { to: '/guides/how-to-read-standard-ebooks-on-iphone', title: 'How to read Standard Ebooks on iPhone', desc: 'Beautifully made free classics, step by step.' },
   { to: '/guides/how-to-read-project-gutenberg-books-on-iphone', title: 'How to read Project Gutenberg books on iPhone', desc: '70,000+ free books, and how to read them well.' },
