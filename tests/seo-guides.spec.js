@@ -141,6 +141,11 @@ test('best free read-aloud apps guide renders, credits Abe and lists the apps', 
   }
 
   await expect(page.locator('main a[href="/guides/how-to-have-books-read-aloud-on-iphone"]').first()).toBeVisible()
+
+  await expect(page.getByText('What else leaf does', { exact: true })).toBeVisible()
+  const image = page.getByAltText('leaf reading a book aloud on iPhone, with the line being read lit and the rest of the page softened')
+  await image.scrollIntoViewIfNeeded()
+  await expect(image).toHaveJSProperty('complete', true)
 })
 
 test('read-aloud apps guide is linked from the guides hub, homepage and footer', async ({ page }) => {

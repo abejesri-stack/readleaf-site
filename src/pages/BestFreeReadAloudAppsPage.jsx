@@ -290,9 +290,33 @@ export default function BestFreeReadAloudAppsPage() {
             <p style={paragraph}>
               <strong style={strong}>Free:</strong> Apple&rsquo;s voices, unlimited, always. Nineteen natural leaf voices for 20 minutes a day, unlimited with leaf Pro. They run on your iPhone, so they work offline and your books are never uploaded.
             </p>
-            <p style={paragraph}>
-              It reads EPUB, Markdown and PDF files and the 70,000+ free classics from Standard Ebooks and Project Gutenberg in its Explore tab, and keeps reading with the screen locked.
-            </p>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 'var(--space-5)', alignItems: 'start', margin: 'var(--space-4) 0' }}>
+              <div>
+                <p style={{ ...paragraph, color: 'var(--color-ink)', fontWeight: 600 }}>What else leaf does</p>
+                <ul style={{ ...textStyle, paddingLeft: '1.2rem', margin: 0 }}>
+                  <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>Three ways to follow along:</strong> light up the whole line, the sentence with a marker on the word, or just the word.</li>
+                  <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>Read-along without the voice:</strong> the highlight moves at a pace you choose, from 100 to 350 words a minute, to keep you reading steadily.</li>
+                  <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>Built for the phone:</strong> swipe up to turn the page with a page curl or a slide, or scroll continuously.</li>
+                  <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>Keeps reading with the screen locked,</strong> with play, pause and skip back on the lock screen and your headphones.</li>
+                  <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>PDFs read aloud column by column,</strong> not across the page.</li>
+                  <li style={{ marginBottom: 'var(--space-2)' }}><strong style={strong}>70,000+ free classics</strong> from Standard Ebooks and Project Gutenberg in its Explore tab, plus your own EPUB, Markdown and PDF files.</li>
+                  <li><strong style={strong}>No account, no ads,</strong> no streaks or goals.</li>
+                </ul>
+              </div>
+              <figure style={{ margin: 0, textAlign: 'center' }}>
+                <img
+                  src="/screenshots/screenshot-readalong.png"
+                  alt="leaf reading a book aloud on iPhone, with the line being read lit and the rest of the page softened"
+                  width="260"
+                  height="563"
+                  loading="lazy"
+                  style={{ width: 'min(100%, 260px)', height: 'auto', borderRadius: '24px', boxShadow: '0 24px 60px rgba(43,43,43,0.16)', border: '1px solid rgba(43,43,43,0.08)' }}
+                />
+                <figcaption style={{ ...textStyle, fontSize: '0.85rem', lineHeight: 1.5, marginTop: 'var(--space-2)' }}>
+                  The line being read lights up; the rest stays readable.
+                </figcaption>
+              </figure>
+            </div>
             <p style={paragraph}>
               <strong style={strong}>Limits:</strong> leaf voices read English books, on iPhones with 6 GB of memory or more. There are no cloud voices.
             </p>
