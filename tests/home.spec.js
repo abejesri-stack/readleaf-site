@@ -8,7 +8,7 @@ test.beforeEach(async ({ page }) => {
 test('hero shows the headline and the Willows passage', async ({ page }) => {
   await page.goto('/')
 
-  await expect(page).toHaveTitle('leaf: eBook Reader - Vertical-Swipe Book Reader for iPhone')
+  await expect(page).toHaveTitle('leaf: eBook Reader for iPhone – Vertical Swipe & Read Aloud')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Read it. Or hear it.')
   await expect(page.getByText('A calm reader built for the phone')).toBeVisible()
   await expect(page.getByTestId('hero-passage')).toContainText('messing about in boats')

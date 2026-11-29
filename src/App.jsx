@@ -48,7 +48,7 @@ function App() {
   useEffect(() => {
     // The OG card image and og:type come from index.html.
     setPageMeta({
-      title: 'leaf: eBook Reader - Vertical-Swipe Book Reader for iPhone',
+      title: 'leaf: eBook Reader for iPhone – Vertical Swipe & Read Aloud',
       description: 'An ebook reader built for the phone: swipe up to turn the page, or let natural leaf voices read to you, offline. Free classics from Standard Ebooks and Project Gutenberg, your own EPUB, PDF and Markdown files, and no ads.',
       ogDescription: 'Read it, or hear it. A calm ebook reader built for the phone, with natural voices that read along, free classics and your own files.',
       canonical: 'https://readleaf.co/',
